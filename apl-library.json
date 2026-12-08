@@ -1,0 +1,20 @@
+{
+  "name": "bitconvertor",
+  "package": "bitconvertor",
+  "version": "1.0.0",
+  "title": "مكتبة bitconvertor للغة APL",
+  "description": "مكتبة bitconvertor للغة APL. كلمات عربية للغة APL تلف حزمة bitconvertor.",
+  "entry": "bitconvertor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bitconvertor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bitconvertor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bitconvertor"
+}
